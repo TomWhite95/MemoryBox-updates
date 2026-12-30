@@ -1,19 +1,19 @@
 {
- "version": "0.3.0",
+ "version": "0.4.0",
  "notes": {
-  "en": "Memory Box now updates itself, and resetting a forgotten password with your recovery code is easier.",
-  "pl": "Pudełko wspomnień aktualizuje się teraz samo, a zapomniane hasło łatwiej zmienić kodem odzyskiwania."
+  "en": "Open your box with Touch ID, Windows Hello or Face ID, chosen on each device. And open it on your phone, at home and away.",
+  "pl": "Otwieraj pudełko przez Touch ID, Windows Hello albo Face ID, osobno na każdym urządzeniu. I otwieraj je na telefonie, w domu i poza nim."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 9605120,
-   "sha256": "2945f079ab33088b443729ef15af9ef6baab3bd8eedb7cffc8c8749570521226"
+   "size": 24336384,
+   "sha256": "8de2ce6cec43678fc2e514fd7ee309699f97c5d7b27254b9766c153c96c63c21"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 7766325,
-   "sha256": "b1fdbad95a3da983bf74ba2c224ae833baf701f9896e0a9590a08d630be9b094"
+   "size": 18205098,
+   "sha256": "a852d970c42db4bc52f86e6aacadb8371add673296d6484345b59e36090d4ce2"
   }
  }
 }
