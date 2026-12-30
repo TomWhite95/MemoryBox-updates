@@ -1,19 +1,19 @@
 {
- "version": "0.4.0",
+ "version": "0.5.0",
  "notes": {
-  "en": "Open your box with Touch ID, Windows Hello or Face ID, chosen on each device. And open it on your phone, at home and away.",
-  "pl": "Otwieraj pudełko przez Touch ID, Windows Hello albo Face ID, osobno na każdym urządzeniu. I otwieraj je na telefonie, w domu i poza nim."
+  "en": "Your phone no longer needs an app: scan a code and your box opens. The private way with the Tailscale app is still there.",
+  "pl": "Telefon nie potrzebuje już aplikacji: skanujesz kod i pudełko się otwiera. Prywatny sposób z aplikacją Tailscale nadal jest dostępny."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 24336384,
-   "sha256": "8de2ce6cec43678fc2e514fd7ee309699f97c5d7b27254b9766c153c96c63c21"
+   "size": 24375296,
+   "sha256": "cb7dbbbf63f82e060779619aaac0b56b44ef415b0ee39a257476cc9163393e59"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18205098,
-   "sha256": "a852d970c42db4bc52f86e6aacadb8371add673296d6484345b59e36090d4ce2"
+   "size": 18237047,
+   "sha256": "531e8aa4db855d649396866585f43797d2ed35b83fce1949e7a082ca267eaedc"
   }
  }
 }
