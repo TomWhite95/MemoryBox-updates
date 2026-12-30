@@ -1,19 +1,19 @@
 {
- "version": "0.7.0",
+ "version": "0.8.0",
  "notes": {
-  "en": "Show a friend chosen memories with a link: they can only look, or make a Memory Box of their own. You see who has access and can stop it. Also new: several photos make a little pile, people can be tagged in single photos, memories can last several days, titles have emojis, a friendship box can start with people you already have, and there is a page for bugs and suggestions.",
-  "pl": "Pokaż komuś wybrane wspomnienia przez link: można tylko oglądać albo założyć własne pudełko. Widzisz, kto ma dostęp, i możesz go zakończyć. Nowe są też: stosik, gdy zdjęć jest kilka, osoby na pojedynczych zdjęciach, wspomnienia trwające kilka dni, emoji w tytułach, pudełko przyjaźni z osób, które już masz, oraz strona na błędy i pomysły."
+  "en": "Settings in one place, sections that fold away, 38 more types of memories and all of them editable, Family and Friends, Your profile, people linked with the family tree, decade boxes and Pack it all away, places with drawings of towns, and both names on friendship boxes.",
+  "pl": "Ustawienia w jednym miejscu, zwijane części, 38 nowych rodzajów wspomnień i każdy do zmiany, Rodzina i Przyjaciele, Twój profil, osoby połączone z drzewem, pudełka dekad i Schowaj wszystko, miejsca z rysunkami miast oraz oba imiona na pudełkach przyjaźni."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 24650752,
-   "sha256": "1ff17733c91bf8318ba30e907fbe9098e31d6562133bbe0df875058d5e237ca7"
+   "size": 24722944,
+   "sha256": "c57054d808fc826c6f9e852299c908c74b1dc0ea436b344fdac1e1d2447c7be3"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18395871,
-   "sha256": "c76b22c435ae5c1056672eb94860fb71cffdaab771bf0f034295e38314ab88a6"
+   "size": 18440783,
+   "sha256": "706a2702fa845775580dd70f87ea2974fc445ff495fa9b5dd07a42b62a1ba63d"
   }
  }
 }
