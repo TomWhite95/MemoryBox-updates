@@ -1,19 +1,19 @@
 {
- "version": "0.6.0",
+ "version": "0.6.1",
  "notes": {
-  "en": "Delete any box and get it back for 30 days. Many more avatars, and ready-made characters for boxes you already have. Friends and children are under People too. Photos have their name underneath.",
-  "pl": "Każde pudełko można usunąć i przywrócić przez 30 dni. Dużo więcej możliwości przy avatarach i gotowe postacie także dla istniejących pudełek. Przyjaciele i dzieci są też w „Ludziach”. Zdjęcia mają podpis."
+  "en": "Polish letters in family tree files are read properly, and names that came in garbled can be put right with one button. People shows only those with a memory. Search finds Wrocław when you type Wroclaw. The home page tells you when there is a new version. Friendlier eyes on the characters.",
+  "pl": "Polskie litery w plikach z drzewem są odczytywane poprawnie, a zepsute nazwiska naprawisz jednym przyciskiem. W „Ludziach” są tylko osoby ze wspomnieniami. Szukanie działa też bez polskich znaków. Strona główna mówi, gdy jest nowa wersja. Postacie mają milsze oczy."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 24444416,
-   "sha256": "f6317740c3f9c943f4e79045b512129117bdb15444dee27f75fd10d7341d162d"
+   "size": 24523776,
+   "sha256": "d201b42835cedecdf7bc9b4651dc9cfb804e87b3bd826608ffb10c31d3dcde33"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18266677,
-   "sha256": "e6c0adabdcc799b718bdb75b4c4766b48c773bcd460302f53ec4d362a5216b4a"
+   "size": 18296400,
+   "sha256": "bd921496777e1be247593458c8e69277b2d70045b9ad2febf6a05673d360533e"
   }
  }
 }
