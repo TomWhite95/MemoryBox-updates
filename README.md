@@ -1,8 +1,63 @@
-# Memory Box: downloads
+# Memory Box
 
-Installed copies of Memory Box look here for new versions. They only install what carries the right signature.
+A private box for your memories. It lives on your own computer, locked with your password. No memories are ever sent here.
 
-- Windows: [MemoryBoxSetup.exe](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBoxSetup.exe)
-- Mac: [MemoryBox-Mac.zip](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBox-Mac.zip)
+[Po polsku](#po-polsku)
 
-No memories are ever sent here.
+## Windows 10 or 11
+
+**[Download Memory Box for Windows](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBoxSetup.exe)**
+
+1. Click the link above. A file called **MemoryBoxSetup.exe** is saved to your Downloads. You don't need a GitHub account.
+2. If your browser says the file isn't commonly downloaded, open the **…** menu next to it and choose **Keep**, then **Keep anyway** if it asks again.
+3. Open the file. If a blue window says **Windows protected your PC**, click **More info**, then **Run anyway**. It appears because the program isn't registered with Microsoft.
+4. Choose English or Polish, then click **Install**. When it's ready, click **Open Memory Box**. It opens in your browser, but it only exists on your computer.
+5. Choose a password of **at least 12 characters**. Three or four random words work well. Type it twice, then click **Make my box**.
+6. You'll see a **recovery code**. Write it down or print it, and keep it somewhere safe, away from the computer. If you forget your password, you'll need it to get back in. Nobody else can open your box for you.
+
+If you're starting your own box, don't choose **My box is on another computer**. That is only for joining two of your own computers.
+
+## Mac, macOS 13 or newer
+
+**[Download Memory Box for Mac](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBox-Mac.zip)**
+
+1. Open **MemoryBox-Mac.zip** in your Downloads, then open **Memory Box**.
+2. The Mac blocks it the first time, because the program isn't registered with Apple. Click **Done**.
+3. Open **System Settings**, then **Privacy & Security**. Scroll down and click **Open Anyway**.
+4. Carry on from step 4 above.
+
+## Updates
+
+Memory Box updates itself, unless you switch that off, and your memories stay as they are. It only installs updates that carry the right signature.
+
+---
+
+# Po polsku
+
+Prywatne pudełko na wspomnienia. Jest na Twoim komputerze, zamknięte Twoim hasłem. Żadne wspomnienia nigdy tu nie trafiają.
+
+## Windows 10 lub 11
+
+**[Pobierz Pudełko wspomnień na Windows](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBoxSetup.exe)**
+
+1. Kliknij link powyżej. Plik **MemoryBoxSetup.exe** zapisze się w folderze Pobrane. Konto GitHub nie jest potrzebne.
+2. Jeśli przeglądarka ostrzega, że plik jest rzadko pobierany, otwórz menu **…** obok niego i wybierz **Zachowaj**, a gdy zapyta jeszcze raz, **Zachowaj mimo to**.
+3. Otwórz plik. Jeśli niebieskie okno pokaże, że system Windows ochronił ten komputer, kliknij **Więcej informacji**, a potem **Uruchom mimo to**. Program nie jest zarejestrowany w Microsoft, stąd to okno.
+4. Wybierz język i kliknij **Zainstaluj**. Gdy wszystko będzie gotowe, kliknij **Otwórz Pudełko wspomnień**. Otwiera się w przeglądarce, ale jest tylko na Twoim komputerze.
+5. Wymyśl hasło: **co najmniej 12 znaków**. Dobre są trzy lub cztery przypadkowe słowa. Wpisz je dwa razy i kliknij **Załóż pudełko**.
+6. Zobaczysz **kod odzyskiwania**. Zapisz go albo wydrukuj i trzymaj w bezpiecznym miejscu, z dala od komputera. Będzie potrzebny, jeśli zapomnisz hasła. Nikt inny nie otworzy pudełka za Ciebie.
+
+Jeśli zakładasz własne pudełko, nie wybieraj **Moje pudełko jest na innym komputerze**. To służy tylko do połączenia dwóch własnych komputerów.
+
+## Mac, macOS 13 lub nowszy
+
+**[Pobierz Pudełko wspomnień na Maca](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBox-Mac.zip)**
+
+1. Otwórz **MemoryBox-Mac.zip** w folderze Pobrane, a potem **Memory Box**.
+2. Za pierwszym razem Mac zablokuje program, bo nie jest zarejestrowany w Apple. Zamknij komunikat.
+3. Otwórz **Ustawienia systemowe**, potem **Prywatność i ochrona**. Przewiń w dół i kliknij **Otwórz mimo to**.
+4. Dalej tak samo jak od kroku 4 powyżej.
+
+## Aktualizacje
+
+Program aktualizuje się sam, chyba że to wyłączysz, a wspomnienia zostają bez zmian. Instaluje tylko aktualizacje z właściwym podpisem.
