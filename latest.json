@@ -1,19 +1,19 @@
 {
- "version": "0.6.1",
+ "version": "0.7.0",
  "notes": {
-  "en": "Polish letters in family tree files are read properly, and names that came in garbled can be put right with one button. People shows only those with a memory. Search finds Wrocław when you type Wroclaw. The home page tells you when there is a new version. Friendlier eyes on the characters.",
-  "pl": "Polskie litery w plikach z drzewem są odczytywane poprawnie, a zepsute nazwiska naprawisz jednym przyciskiem. W „Ludziach” są tylko osoby ze wspomnieniami. Szukanie działa też bez polskich znaków. Strona główna mówi, gdy jest nowa wersja. Postacie mają milsze oczy."
+  "en": "Show a friend chosen memories with a link: they can only look, or make a Memory Box of their own. You see who has access and can stop it. Also new: several photos make a little pile, people can be tagged in single photos, memories can last several days, titles have emojis, a friendship box can start with people you already have, and there is a page for bugs and suggestions.",
+  "pl": "Pokaż komuś wybrane wspomnienia przez link: można tylko oglądać albo założyć własne pudełko. Widzisz, kto ma dostęp, i możesz go zakończyć. Nowe są też: stosik, gdy zdjęć jest kilka, osoby na pojedynczych zdjęciach, wspomnienia trwające kilka dni, emoji w tytułach, pudełko przyjaźni z osób, które już masz, oraz strona na błędy i pomysły."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 24523776,
-   "sha256": "d201b42835cedecdf7bc9b4651dc9cfb804e87b3bd826608ffb10c31d3dcde33"
+   "size": 24650752,
+   "sha256": "1ff17733c91bf8318ba30e907fbe9098e31d6562133bbe0df875058d5e237ca7"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18296400,
-   "sha256": "bd921496777e1be247593458c8e69277b2d70045b9ad2febf6a05673d360533e"
+   "size": 18395871,
+   "sha256": "c76b22c435ae5c1056672eb94860fb71cffdaab771bf0f034295e38314ab88a6"
   }
  }
 }
