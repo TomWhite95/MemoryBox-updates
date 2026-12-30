@@ -1,0 +1,19 @@
+{
+ "version": "0.3.0",
+ "notes": {
+  "en": "Memory Box now updates itself, and resetting a forgotten password with your recovery code is easier.",
+  "pl": "Pudełko wspomnień aktualizuje się teraz samo, a zapomniane hasło łatwiej zmienić kodem odzyskiwania."
+ },
+ "files": {
+  "windows": {
+   "name": "MemoryBoxSetup.exe",
+   "size": 9605120,
+   "sha256": "2945f079ab33088b443729ef15af9ef6baab3bd8eedb7cffc8c8749570521226"
+  },
+  "darwin": {
+   "name": "MemoryBox-Mac.zip",
+   "size": 7766325,
+   "sha256": "b1fdbad95a3da983bf74ba2c224ae833baf701f9896e0a9590a08d630be9b094"
+  }
+ }
+}
