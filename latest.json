@@ -1,19 +1,19 @@
 {
- "version": "0.5.0",
+ "version": "0.6.0",
  "notes": {
-  "en": "Your phone no longer needs an app: scan a code and your box opens. The private way with the Tailscale app is still there.",
-  "pl": "Telefon nie potrzebuje już aplikacji: skanujesz kod i pudełko się otwiera. Prywatny sposób z aplikacją Tailscale nadal jest dostępny."
+  "en": "Delete any box and get it back for 30 days. Many more avatars, and ready-made characters for boxes you already have. Friends and children are under People too. Photos have their name underneath.",
+  "pl": "Każde pudełko można usunąć i przywrócić przez 30 dni. Dużo więcej możliwości przy avatarach i gotowe postacie także dla istniejących pudełek. Przyjaciele i dzieci są też w „Ludziach”. Zdjęcia mają podpis."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 24375296,
-   "sha256": "cb7dbbbf63f82e060779619aaac0b56b44ef415b0ee39a257476cc9163393e59"
+   "size": 24444416,
+   "sha256": "f6317740c3f9c943f4e79045b512129117bdb15444dee27f75fd10d7341d162d"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18237047,
-   "sha256": "531e8aa4db855d649396866585f43797d2ed35b83fce1949e7a082ca267eaedc"
+   "size": 18266677,
+   "sha256": "e6c0adabdcc799b718bdb75b4c4766b48c773bcd460302f53ec4d362a5216b4a"
   }
  }
 }
