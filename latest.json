@@ -1,19 +1,19 @@
 {
- "version": "0.9.0",
+ "version": "0.9.1",
  "notes": {
-  "en": "Share somebody’s own profile with them, also from your phone. A friend with a Memory Box can connect it to yours: tag each other in a memory and it shows up in both, after a yes. Share your family tree. “On this day” and notifications on your computer or phone. Events inside a year, a simple or advanced family tree, “Roughly when” and a No date box. Lost both password and code? Touch ID or Windows Hello can set new ones.",
-  "pl": "Udostępnij komuś jego własny profil, także z telefonu. Kto ma własne pudełko, może je połączyć z Twoim: oznaczone wspomnienie trafi do obu, po zgodzie. Możesz też udostępnić drzewo rodzinne. „Tego dnia” i powiadomienia na komputerze albo telefonie. Wydarzenia w środku roku, proste albo zaawansowane drzewo, „Mniej więcej” i pudełko bez daty. Nie masz ani hasła, ani kodu? Touch ID albo Windows Hello ustawi nowe."
+  "en": "Your phone finds its way back by itself after an update or after the computer slept, and Memory Box can stay closed. If the computer isn't answering, your phone says which one it is. Lost both your password and your recovery code? A phone with Face ID or a fingerprint can now set new ones.",
+  "pl": "Telefon sam wraca do połączenia po aktualizacji i po uśpieniu komputera, a Pudełko wspomnień może być zamknięte. Gdy komputer nie odpowiada, telefon powie, o który chodzi. Nie masz ani hasła, ani kodu odzyskiwania? Telefon z Face ID albo odciskiem palca ustawi teraz nowe."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 24964096,
-   "sha256": "91172e67bb03ef10e0051f4da37c3e768a6e2a55af05ae7f3fe4825e38421dff"
+   "size": 24980992,
+   "sha256": "6761501ffb841178fcd3afb96ae95ca3bd1127d93f8e2807b15d5c96be614e69"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18721768,
-   "sha256": "c457dc5576203367b4ae6e8c23abfcb4a6791569c8245b6aa538bf569a4b4dc4"
+   "size": 18732908,
+   "sha256": "9b09393776c9042e4de596ac32a5c13c01118a9aac026fbeab8c228943c1ac9e"
   }
  }
 }
