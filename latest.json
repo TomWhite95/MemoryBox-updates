@@ -1,19 +1,19 @@
 {
- "version": "0.9.1",
+ "version": "0.9.2",
  "notes": {
-  "en": "Your phone finds its way back by itself after an update or after the computer slept, and Memory Box can stay closed. If the computer isn't answering, your phone says which one it is. Lost both your password and your recovery code? A phone with Face ID or a fingerprint can now set new ones.",
-  "pl": "Telefon sam wraca do połączenia po aktualizacji i po uśpieniu komputera, a Pudełko wspomnień może być zamknięte. Gdy komputer nie odpowiada, telefon powie, o który chodzi. Nie masz ani hasła, ani kodu odzyskiwania? Telefon z Face ID albo odciskiem palca ustawi teraz nowe."
+  "en": "Fixes phones that said they weren't linked after the last update: open the shortcut again and it lets you in. Under Your profile you can now choose an avatar you already have, and there is a page with all of them. Choose how names are shown under Family and Friends, and add nicknames under \"Known as\". A memory's page is tidier: everyone appears once, and the details of a photo are behind the three dots.",
+  "pl": "Naprawia telefony, które po ostatniej aktualizacji twierdziły, że nie są połączone: otwórz skrót jeszcze raz, a Cię wpuści. W Twoim profilu wybierzesz teraz awatar, który już masz, a wszystkie są też na jednej stronie. Zdecyduj, jak pokazywać imiona w Rodzinie i Przyjaciołach, i dopisz przezwiska w polu „Znana lub znany jako”. Strona wspomnienia jest prostsza: każdy pojawia się raz, a szczegóły zdjęcia są pod trzema kropkami."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 24980992,
-   "sha256": "6761501ffb841178fcd3afb96ae95ca3bd1127d93f8e2807b15d5c96be614e69"
+   "size": 25008128,
+   "sha256": "2b852a5a7f89f7312a68cacf6b7cad7743886eacfe0ddd9548a37465c5466f45"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18732908,
-   "sha256": "9b09393776c9042e4de596ac32a5c13c01118a9aac026fbeab8c228943c1ac9e"
+   "size": 18746708,
+   "sha256": "16a9b6f6c5c51856837fc40e3a823bcf845515343c671766e679d9db3332c189"
   }
  }
 }
