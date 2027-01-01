@@ -1,19 +1,19 @@
 {
- "version": "0.9.3",
+ "version": "0.9.4",
  "notes": {
-  "en": "Fixed: a share link that was tapped a second time could open a blank page, and white boxes and avatars can be seen on white. The family tree has a new look, with new ways to view it, and you can add memories and facts to a person without a box. You can also look for old records: the sites open in your browser, and what you find gets stars for how well it fits. Whoever you share your tree with sees it with themselves in the middle. If they have a Memory Box, your two trees can keep in step: changes arrive as suggestions, and nothing clashing or removed goes in without your yes. Friendship boxes can be for three. On your phone, one shortcut can open whichever of your two computers is on (Settings). People you share a profile with can change their own avatar, if you allow it: open the person, choose Change what they see and tick the box. Somebody with their own Memory Box now gets your drawn avatar (never a photo) when you share, and is told straight away what you are showing them.",
-  "pl": "Naprawione: link do wspomnień dotknięty po raz drugi mógł otworzyć pustą stronę, a białe pudełka i awatary widać na białym tle. Drzewo rodzinne ma nowy wygląd i nowe widoki, a wspomnienia i fakty możesz dodać do osoby bez zakładania pudełka. Możesz też szukać starych akt: strony otwierają się w przeglądarce, a to, co znajdziesz, dostaje gwiazdki za to, jak dobrze pasuje. Osoba, której udostępniasz drzewo, widzi je od siebie. Jeśli ma Pudełko wspomnień, Wasze drzewa mogą iść w parze: zmiany przychodzą jako propozycje, a nic sprzecznego ani żadne usunięcie nie wejdzie bez Twojej zgody. Pudełko przyjaźni może być dla trzech osób. W telefonie jeden skrót może otwierać ten z dwóch komputerów, który jest włączony (Ustawienia). Osoba, której udostępniasz profil, może zmienić swój awatar, jeśli na to pozwolisz: otwórz tę osobę, wybierz zmianę tego, co widzi, i zaznacz pole. Osoba, która ma własne Pudełko wspomnień, dostaje teraz Twój narysowany awatar (nigdy zdjęcie), gdy jej coś udostępniasz, i od razu widzi, co jej pokazujesz."
+  "en": "Year Wrapped can be about a year with one or more people, and you can send it to anyone as a video, pictures or a PDF. Boxes somebody shares with you now stand on your home page under Shared with you, and what people send you shows within seconds while your box is open. You can use the avatar somebody drew for you as your own, and your own avatar goes to the boxes you are connected with unless you say no (Your profile). Family tree: after an import it asks which one is you, Show has a simple tree and Only my side, and in the list you can choose several people to change or take out together, by generation too. A copy is kept, so you can put them back. On a computer, locking by itself can be switched off (Settings). The phone shortcut that says when your computer is off now works with one computer, too. White avatars and boxes have a clear edge, and Saved for the children is now called Growing up. Some of this needs the other person to update as well.",
+  "pl": "Podsumowanie roku może być o roku spędzonym z jedną lub kilkoma osobami, a wyślesz je każdemu jako film, obrazki albo PDF. Pudełka, które ktoś Ci udostępnia, stoją teraz na stronie głównej w części „Udostępnione Tobie”, a to, co ktoś Ci przyśle, widać po kilku sekundach, gdy pudełko jest otwarte. Awatar, który ktoś dla Ciebie narysuje, możesz wziąć jako swój, a Twój własny trafia do połączonych pudełek, chyba że to wyłączysz (Twój profil). Drzewo rodzinne: po imporcie pyta, która osoba to Ty, w „Wygląd” jest proste drzewo i „Tylko moją stronę”, a na liście możesz wybrać kilka osób i razem je zmienić lub usunąć, także według pokoleń. Zostaje kopia, więc można je przywrócić. Na komputerze możesz wyłączyć samoczynne zamykanie (Ustawienia). Skrót w telefonie, który mówi, że komputer jest wyłączony, działa teraz także z jednym komputerem. Białe awatary i pudełka mają wyraźną krawędź, a „Odkładane dla dzieci” nazywa się teraz „Dorastanie”. Część zmian wymaga aktualizacji także u drugiej osoby."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 25228800,
-   "sha256": "cf9133ea0882bbf001b8cab90bb254c5c3680d8e93cd738ec2eda9370813d60a"
+   "size": 25327616,
+   "sha256": "b1bb4e70af07a5b21d69864820c049b05c98d805d8504281ed9fe0e4a2857391"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18884352,
-   "sha256": "5ede8ff7785c2fcb1d34042ee629d004bf580c7dcca444deabe3bd7188ddf003"
+   "size": 18952754,
+   "sha256": "eda2b08ba2e2e365a6ff0036f210c4f6d525bb9d2c569755f8c839ae203cbd3b"
   }
  }
 }
