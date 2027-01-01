@@ -1,19 +1,19 @@
 {
- "version": "0.9.6",
+ "version": "0.9.7",
  "notes": {
-  "en": "When you link with a friend, you can now set up their own Memory Box. They get their avatar, their place in the family tree, already linked to you, and the memories you tagged them in, with the photos, saved on their own computer. A box you share comes too, with everything in it. Before anything is sent, you see the whole list and can leave things out. New memories with them follow by themselves ten minutes later, unless you stop them. Already linked? On the Sharing page, press Look through the list next to their name. They need this version too. Also repaired: when many photos were brought in at once, a few could go missing. If you brought in many with the last version, choose the same ones again: those you have are left out, and only the missing ones come in.",
-  "pl": "Gdy łączysz się ze znajomą osobą, możesz teraz przygotować jej własne Pudełko wspomnień. Dostanie swój awatar, swoje miejsce w drzewie rodzinnym, od razu połączone z Tobą, oraz wspomnienia, na których ją oznaczono, ze zdjęciami, zapisane na jej własnym komputerze. Wspólne pudełko też do niej trafi, z całą zawartością. Zanim cokolwiek zostanie wysłane, zobaczysz całą listę i możesz coś z niej wykreślić. Nowe wspomnienia z tą osobą pójdą same po dziesięciu minutach, chyba że je zatrzymasz. Jesteście już połączeni? Na stronie udostępniania naciśnij „Przejrzyj listę” przy jej imieniu. Ta osoba też potrzebuje tej wersji. Naprawione: gdy dodawano wiele zdjęć naraz, kilka mogło zniknąć. Jeśli dodano wiele zdjęć w poprzedniej wersji, wybierz te same jeszcze raz: te, które już są, zostaną pominięte, a wejdą tylko brakujące."
+  "en": "New memories now reach a friend whose Memory Box you set up even when you close Memory Box or it locks by itself: before, they often stayed behind. Your computer still has to be on, and your friend’s Memory Box open. What you add on your phone goes too. You can press Send it now on a memory instead of waiting ten minutes. On the Sharing page you can see what is on its way, how much has arrived, and whether your friend has said yes yet. Your friend needs this version too. Also repaired in the version before this one: when many photos were brought in at once, a few could go missing. If that may be you, choose the same photos again: only the missing ones come in.",
+  "pl": "Nowe wspomnienia docierają teraz do osoby, której przygotowano pudełko, także wtedy, gdy zamkniesz Pudełko wspomnień albo samo się zablokuje: wcześniej często zostawały u Ciebie. Twój komputer nadal musi być włączony, a Pudełko tej osoby otwarte. To, co dodasz w telefonie, też dotrze. Przy wspomnieniu możesz nacisnąć „Wyślij teraz”, zamiast czekać dziesięć minut. Na stronie udostępniania widać, co jest w drodze, ile już dotarło i czy ta osoba się zgodziła. Ona też potrzebuje tej wersji. W poprzedniej wersji naprawiono też błąd: gdy dodawano wiele zdjęć naraz, kilka mogło zniknąć. Jeśli mogło to spotkać Ciebie, wybierz te same zdjęcia jeszcze raz: wejdą tylko brakujące."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 25413120,
-   "sha256": "2df3fd299febed93a3cb6a1390b8cc3f75184d8d08df16e2298a44929e69fa93"
+   "size": 25426432,
+   "sha256": "8fb462836bcd0d3103293af56331df2b89de4ba52039f162bc5a404e03db51fa"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18999998,
-   "sha256": "5e6ae2609f64840448f9c531c11735b07b8ad948d7a20b94f0ad8ab2f427d806"
+   "size": 19010422,
+   "sha256": "2677c5814eba9b75a742cf9595a321a6ba77526fe1837fb958f9661a7c9ae2f4"
   }
  }
 }
