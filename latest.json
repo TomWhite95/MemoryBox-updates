@@ -1,19 +1,19 @@
 {
- "version": "0.9.4",
+ "version": "0.9.5",
  "notes": {
-  "en": "Year Wrapped can be about a year with one or more people, and you can send it to anyone as a video, pictures or a PDF. Boxes somebody shares with you now stand on your home page under Shared with you, and what people send you shows within seconds while your box is open. You can use the avatar somebody drew for you as your own, and your own avatar goes to the boxes you are connected with unless you say no (Your profile). Family tree: after an import it asks which one is you, Show has a simple tree and Only my side, and in the list you can choose several people to change or take out together, by generation too. A copy is kept, so you can put them back. On a computer, locking by itself can be switched off (Settings). The phone shortcut that says when your computer is off now works with one computer, too. White avatars and boxes have a clear edge, and Saved for the children is now called Growing up. Some of this needs the other person to update as well.",
-  "pl": "Podsumowanie roku może być o roku spędzonym z jedną lub kilkoma osobami, a wyślesz je każdemu jako film, obrazki albo PDF. Pudełka, które ktoś Ci udostępnia, stoją teraz na stronie głównej w części „Udostępnione Tobie”, a to, co ktoś Ci przyśle, widać po kilku sekundach, gdy pudełko jest otwarte. Awatar, który ktoś dla Ciebie narysuje, możesz wziąć jako swój, a Twój własny trafia do połączonych pudełek, chyba że to wyłączysz (Twój profil). Drzewo rodzinne: po imporcie pyta, która osoba to Ty, w „Wygląd” jest proste drzewo i „Tylko moją stronę”, a na liście możesz wybrać kilka osób i razem je zmienić lub usunąć, także według pokoleń. Zostaje kopia, więc można je przywrócić. Na komputerze możesz wyłączyć samoczynne zamykanie (Ustawienia). Skrót w telefonie, który mówi, że komputer jest wyłączony, działa teraz także z jednym komputerem. Białe awatary i pudełka mają wyraźną krawędź, a „Odkładane dla dzieci” nazywa się teraz „Dorastanie”. Część zmian wymaga aktualizacji także u drugiej osoby."
+  "en": "You can bring in many photos at once, from your phone’s gallery or from a folder on your computer: press Bring in many photos on the home page. They wait there until you sort them, today or another day, and only you can see them. They are grouped by the day they were taken. Choose several and put them into boxes, events or types of memories, and say who was there. Photos that are already in Memory Box are left out, and if the connection drops, it goes on by itself.",
+  "pl": "Możesz dodać wiele zdjęć naraz, z galerii w telefonie albo z folderu na komputerze: na stronie głównej naciśnij „Dodaj wiele zdjęć”. Czekają tam, aż je ułożysz, dziś albo innego dnia, i widzisz je tylko Ty. Są pogrupowane według dnia, w którym powstały. Zaznacz kilka i odłóż je do pudełek, wydarzeń lub rodzajów wspomnień, i zaznacz, kto tam był. Zdjęcia, które już są w Pudełku wspomnień, są pomijane, a gdy zniknie połączenie, dodawanie ruszy potem samo."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 25327616,
-   "sha256": "b1bb4e70af07a5b21d69864820c049b05c98d805d8504281ed9fe0e4a2857391"
+   "size": 25364480,
+   "sha256": "5c98d0e275e0a70ed6be7644ca717d1db73d1ffaa1c1cc29293b38e556a8653c"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18952754,
-   "sha256": "eda2b08ba2e2e365a6ff0036f210c4f6d525bb9d2c569755f8c839ae203cbd3b"
+   "size": 18976137,
+   "sha256": "a98741cdd62e96026115d6240bea9413330609bf4ea494e248804ec995a14e42"
   }
  }
 }
