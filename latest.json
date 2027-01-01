@@ -1,19 +1,19 @@
 {
- "version": "0.9.5",
+ "version": "0.9.6",
  "notes": {
-  "en": "You can bring in many photos at once, from your phone’s gallery or from a folder on your computer: press Bring in many photos on the home page. They wait there until you sort them, today or another day, and only you can see them. They are grouped by the day they were taken. Choose several and put them into boxes, events or types of memories, and say who was there. Photos that are already in Memory Box are left out, and if the connection drops, it goes on by itself.",
-  "pl": "Możesz dodać wiele zdjęć naraz, z galerii w telefonie albo z folderu na komputerze: na stronie głównej naciśnij „Dodaj wiele zdjęć”. Czekają tam, aż je ułożysz, dziś albo innego dnia, i widzisz je tylko Ty. Są pogrupowane według dnia, w którym powstały. Zaznacz kilka i odłóż je do pudełek, wydarzeń lub rodzajów wspomnień, i zaznacz, kto tam był. Zdjęcia, które już są w Pudełku wspomnień, są pomijane, a gdy zniknie połączenie, dodawanie ruszy potem samo."
+  "en": "When you link with a friend, you can now set up their own Memory Box. They get their avatar, their place in the family tree, already linked to you, and the memories you tagged them in, with the photos, saved on their own computer. A box you share comes too, with everything in it. Before anything is sent, you see the whole list and can leave things out. New memories with them follow by themselves ten minutes later, unless you stop them. Already linked? On the Sharing page, press Look through the list next to their name. They need this version too. Also repaired: when many photos were brought in at once, a few could go missing. If you brought in many with the last version, choose the same ones again: those you have are left out, and only the missing ones come in.",
+  "pl": "Gdy łączysz się ze znajomą osobą, możesz teraz przygotować jej własne Pudełko wspomnień. Dostanie swój awatar, swoje miejsce w drzewie rodzinnym, od razu połączone z Tobą, oraz wspomnienia, na których ją oznaczono, ze zdjęciami, zapisane na jej własnym komputerze. Wspólne pudełko też do niej trafi, z całą zawartością. Zanim cokolwiek zostanie wysłane, zobaczysz całą listę i możesz coś z niej wykreślić. Nowe wspomnienia z tą osobą pójdą same po dziesięciu minutach, chyba że je zatrzymasz. Jesteście już połączeni? Na stronie udostępniania naciśnij „Przejrzyj listę” przy jej imieniu. Ta osoba też potrzebuje tej wersji. Naprawione: gdy dodawano wiele zdjęć naraz, kilka mogło zniknąć. Jeśli dodano wiele zdjęć w poprzedniej wersji, wybierz te same jeszcze raz: te, które już są, zostaną pominięte, a wejdą tylko brakujące."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 25364480,
-   "sha256": "5c98d0e275e0a70ed6be7644ca717d1db73d1ffaa1c1cc29293b38e556a8653c"
+   "size": 25413120,
+   "sha256": "2df3fd299febed93a3cb6a1390b8cc3f75184d8d08df16e2298a44929e69fa93"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18976137,
-   "sha256": "a98741cdd62e96026115d6240bea9413330609bf4ea494e248804ec995a14e42"
+   "size": 18999998,
+   "sha256": "5e6ae2609f64840448f9c531c11735b07b8ad948d7a20b94f0ad8ab2f427d806"
   }
  }
 }
