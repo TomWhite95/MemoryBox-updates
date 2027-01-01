@@ -1,14 +1,20 @@
 # Memory Box
 
-A private box for your memories. It lives on your own computer, locked with your password. No memories are ever sent here.
+**A private box for everything you want to remember.** Photos, films, recordings, letters and stories, in a box for each year, with a place for family, friends, children, pets and trips.
 
-[Po polsku](#po-polsku)
+It lives on your own computer, locked with your password. No account, no adverts. In English and Polish. · [Po polsku](#pudełko-wspomnień)
 
-## Windows 10 or 11
+<a href="https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBoxSetup.exe"><img src="pictures/windows-en.svg" alt="Download for Windows" height="56"></a>&nbsp;&nbsp;<a href="https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBox-Mac.zip"><img src="pictures/mac-en.svg" alt="Download for Mac" height="56"></a>
 
-**[Download Memory Box for Windows](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBoxSetup.exe)**
+For Windows 10 or 11, or a Mac with macOS 13 or newer. You don't need a GitHub account.
 
-1. Click the link above. A file called **MemoryBoxSetup.exe** is saved to your Downloads. You don't need a GitHub account.
+![The home page: a stack of coloured boxes, one for each year, next to a shelf with the family](pictures/home.webp)
+
+<sub>The people and memories in this picture are made up.</sub>
+
+## Install on Windows
+
+1. Click **Download for Windows** above. A file called **MemoryBoxSetup.exe** is saved to your Downloads.
 2. If your browser says the file isn't commonly downloaded, open the **…** menu next to it and choose **Keep**, then **Keep anyway** if it asks again.
 3. Open the file. If a blue window says **Windows protected your PC**, click **More info**, then **Run anyway**. It appears because the program isn't registered with Microsoft.
 4. Choose English or Polish, then click **Install**. When it's ready, click **Open Memory Box**. It opens in your browser, but it only exists on your computer.
@@ -17,30 +23,32 @@ A private box for your memories. It lives on your own computer, locked with your
 
 If you're starting your own box, don't choose **My box is on another computer**. That is only for joining two of your own computers.
 
-## Mac, macOS 13 or newer
+## Install on a Mac
 
-**[Download Memory Box for Mac](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBox-Mac.zip)**
-
-1. Open **MemoryBox-Mac.zip** in your Downloads, then open **Memory Box**.
+1. Click **Download for Mac** above. Open **MemoryBox-Mac.zip** in your Downloads, then open **Memory Box**.
 2. The Mac blocks it the first time, because the program isn't registered with Apple. Click **Done**.
 3. Open **System Settings**, then **Privacy & Security**. Scroll down and click **Open Anyway**.
-4. Carry on from step 4 above.
+4. Carry on from step 4 of the Windows steps.
 
-## Updates
+## After that
 
-Memory Box updates itself, unless you switch that off, and your memories stay as they are. It only installs updates that carry the right signature.
+Memory Box keeps itself up to date, unless you switch that off, and your memories stay as they are. You don't need to come back here. It only installs new versions that carry the right signature.
 
 ---
 
-# Po polsku
+# Pudełko wspomnień
 
-Prywatne pudełko na wspomnienia. Jest na Twoim komputerze, zamknięte Twoim hasłem. Żadne wspomnienia nigdy tu nie trafiają.
+**Prywatne pudełko na wszystko, co chcesz zapamiętać.** Zdjęcia, filmy, nagrania, listy i historie, w osobnym pudełku na każdy rok, z miejscem dla rodziny, przyjaciół, dzieci, zwierząt i podróży.
 
-## Windows 10 lub 11
+Jest na Twoim komputerze, zamknięte Twoim hasłem. Bez konta i bez reklam. Po polsku i po angielsku.
 
-**[Pobierz Pudełko wspomnień na Windows](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBoxSetup.exe)**
+<a href="https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBoxSetup.exe"><img src="pictures/windows-pl.svg" alt="Pobierz na Windows" height="56"></a>&nbsp;&nbsp;<a href="https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBox-Mac.zip"><img src="pictures/mac-pl.svg" alt="Pobierz na Maca" height="56"></a>
 
-1. Kliknij link powyżej. Plik **MemoryBoxSetup.exe** zapisze się w folderze Pobrane. Konto GitHub nie jest potrzebne.
+Na Windows 10 lub 11 albo na Maca z systemem macOS 13 lub nowszym. Konto GitHub nie jest potrzebne.
+
+## Instalacja na Windows
+
+1. Kliknij **Pobierz na Windows** powyżej. Plik **MemoryBoxSetup.exe** zapisze się w folderze Pobrane.
 2. Jeśli przeglądarka ostrzega, że plik jest rzadko pobierany, otwórz menu **…** obok niego i wybierz **Zachowaj**, a gdy zapyta jeszcze raz, **Zachowaj mimo to**.
 3. Otwórz plik. Jeśli niebieskie okno pokaże, że system Windows ochronił ten komputer, kliknij **Więcej informacji**, a potem **Uruchom mimo to**. Program nie jest zarejestrowany w Microsoft, stąd to okno.
 4. Wybierz język i kliknij **Zainstaluj**. Gdy wszystko będzie gotowe, kliknij **Otwórz Pudełko wspomnień**. Otwiera się w przeglądarce, ale jest tylko na Twoim komputerze.
@@ -49,15 +57,13 @@ Prywatne pudełko na wspomnienia. Jest na Twoim komputerze, zamknięte Twoim has
 
 Jeśli zakładasz własne pudełko, nie wybieraj **Moje pudełko jest na innym komputerze**. To służy tylko do połączenia dwóch własnych komputerów.
 
-## Mac, macOS 13 lub nowszy
+## Instalacja na Macu
 
-**[Pobierz Pudełko wspomnień na Maca](https://github.com/TomWhite95/MemoryBox-updates/raw/main/MemoryBox-Mac.zip)**
-
-1. Otwórz **MemoryBox-Mac.zip** w folderze Pobrane, a potem **Memory Box**.
+1. Kliknij **Pobierz na Maca** powyżej. Otwórz **MemoryBox-Mac.zip** w folderze Pobrane, a potem **Memory Box**.
 2. Za pierwszym razem Mac zablokuje program, bo nie jest zarejestrowany w Apple. Zamknij komunikat.
 3. Otwórz **Ustawienia systemowe**, potem **Prywatność i ochrona**. Przewiń w dół i kliknij **Otwórz mimo to**.
-4. Dalej tak samo jak od kroku 4 powyżej.
+4. Dalej tak samo jak od kroku 4 w instrukcji dla Windows.
 
-## Aktualizacje
+## Co dalej
 
-Program aktualizuje się sam, chyba że to wyłączysz, a wspomnienia zostają bez zmian. Instaluje tylko aktualizacje z właściwym podpisem.
+Program aktualizuje się sam, chyba że to wyłączysz, a wspomnienia zostają bez zmian. Nie trzeba tu wracać. Instaluje tylko nowe wersje z właściwym podpisem.
