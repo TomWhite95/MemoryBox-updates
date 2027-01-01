@@ -1,19 +1,19 @@
 {
- "version": "0.9.2",
+ "version": "0.9.3",
  "notes": {
-  "en": "Fixes phones that said they weren't linked after the last update: open the shortcut again and it lets you in. Under Your profile you can now choose an avatar you already have, and there is a page with all of them. Choose how names are shown under Family and Friends, and add nicknames under \"Known as\". A memory's page is tidier: everyone appears once, and the details of a photo are behind the three dots.",
-  "pl": "Naprawia telefony, które po ostatniej aktualizacji twierdziły, że nie są połączone: otwórz skrót jeszcze raz, a Cię wpuści. W Twoim profilu wybierzesz teraz awatar, który już masz, a wszystkie są też na jednej stronie. Zdecyduj, jak pokazywać imiona w Rodzinie i Przyjaciołach, i dopisz przezwiska w polu „Znana lub znany jako”. Strona wspomnienia jest prostsza: każdy pojawia się raz, a szczegóły zdjęcia są pod trzema kropkami."
+  "en": "Fixed: a share link that was tapped a second time could open a blank page, and white boxes and avatars can be seen on white. The family tree has a new look, with new ways to view it, and you can add memories and facts to a person without a box. You can also look for old records: the sites open in your browser, and what you find gets stars for how well it fits. Whoever you share your tree with sees it with themselves in the middle. If they have a Memory Box, your two trees can keep in step: changes arrive as suggestions, and nothing clashing or removed goes in without your yes. Friendship boxes can be for three. On your phone, one shortcut can open whichever of your two computers is on (Settings). People you share a profile with can change their own avatar, if you allow it: open the person, choose Change what they see and tick the box. Somebody with their own Memory Box now gets your drawn avatar (never a photo) when you share, and is told straight away what you are showing them.",
+  "pl": "Naprawione: link do wspomnień dotknięty po raz drugi mógł otworzyć pustą stronę, a białe pudełka i awatary widać na białym tle. Drzewo rodzinne ma nowy wygląd i nowe widoki, a wspomnienia i fakty możesz dodać do osoby bez zakładania pudełka. Możesz też szukać starych akt: strony otwierają się w przeglądarce, a to, co znajdziesz, dostaje gwiazdki za to, jak dobrze pasuje. Osoba, której udostępniasz drzewo, widzi je od siebie. Jeśli ma Pudełko wspomnień, Wasze drzewa mogą iść w parze: zmiany przychodzą jako propozycje, a nic sprzecznego ani żadne usunięcie nie wejdzie bez Twojej zgody. Pudełko przyjaźni może być dla trzech osób. W telefonie jeden skrót może otwierać ten z dwóch komputerów, który jest włączony (Ustawienia). Osoba, której udostępniasz profil, może zmienić swój awatar, jeśli na to pozwolisz: otwórz tę osobę, wybierz zmianę tego, co widzi, i zaznacz pole. Osoba, która ma własne Pudełko wspomnień, dostaje teraz Twój narysowany awatar (nigdy zdjęcie), gdy jej coś udostępniasz, i od razu widzi, co jej pokazujesz."
  },
  "files": {
   "windows": {
    "name": "MemoryBoxSetup.exe",
-   "size": 25008128,
-   "sha256": "2b852a5a7f89f7312a68cacf6b7cad7743886eacfe0ddd9548a37465c5466f45"
+   "size": 25228800,
+   "sha256": "cf9133ea0882bbf001b8cab90bb254c5c3680d8e93cd738ec2eda9370813d60a"
   },
   "darwin": {
    "name": "MemoryBox-Mac.zip",
-   "size": 18746708,
-   "sha256": "16a9b6f6c5c51856837fc40e3a823bcf845515343c671766e679d9db3332c189"
+   "size": 18884352,
+   "sha256": "5ede8ff7785c2fcb1d34042ee629d004bf580c7dcca444deabe3bd7188ddf003"
   }
  }
 }
